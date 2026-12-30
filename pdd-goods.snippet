@@ -1,0 +1,7 @@
+#!name=PddGoodsSourcing
+#!desc=拼多多商品货源信息提取（goods_id/sku_id/group_id）
+#!author=yourname
+
+^https?:\/\/api\.(pinduoduo|yangkeduo)\.com\/api\/oak\/integration\/render(\?|$) url script-response-body https://raw.githubusercontent.com/<你的用户名>/<仓库>/main/pdd-goods.js
+
+hostname = api.pinduoduo.com, api.yangkeduo.com
